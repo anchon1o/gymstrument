@@ -1,6 +1,8 @@
 # Gymstrument
 
-Xogos para practicar co teu instrumento co micrófono (lectura, reflexos, diana, dixitación, eco, afinador, metrónomo).
+Xogos para practicar co teu instrumento co micrófono (lectura, reflexos, diana, dixitación, eco, rexistro, afinador, metrónomo).
+
+24 instrumentos: metal, madeira (con ocarina e gaita), corda (con ukelele e baixo eléctrico), voz, piano, acordeón e láminas.
 Antes chamábase *Petando!*.
 
 ## Estrutura
@@ -19,3 +21,5 @@ python3 build.py
 
 ```
 Probas: desde a raíz do repo, `python3 fonte/probas/t19.py` (levanta un servidor no porto 8765).
+- `fonte/ill/svg/` e `fonte/ill/debuxar.py` — debuxos vectoriais dos instrumentos novos (o estilo está anotado neles).
+- `fonte/probas/t26.py`, `t27.py` — probas da versión 1.9 (todos os instrumentos e xogos; detección).
